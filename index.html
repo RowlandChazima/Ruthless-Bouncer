@@ -1,0 +1,88 @@
+Index · HTML Copy
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Club Nexus — VIP Checker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Background grain -->
+    <div class="grain"></div>
+
+    <!-- Rope decoration -->
+    <div class="rope-left"></div>
+    <div class="rope-right"></div>
+
+    <main>
+      <header>
+        <div class="club-badge">🎰 CLUB NEXUS</div>
+        <h1>Who Gets In<span class="dot">?</span></h1>
+        <p class="subtitle">
+          The most ruthless bouncer in Nairobi decides your fate.
+        </p>
+      </header>
+
+      <!-- Input Section -->
+      <section class="input-card">
+        <div class="bouncer-avatar" id="bouncerAvatar">🕴️</div>
+        <div class="input-row">
+          <div class="input-group">
+            <label>Full Name</label>
+            <input
+              type="text"
+              id="nameInput"
+              placeholder="e.g. Rowland"
+              autocomplete="off"
+            />
+          </div>
+          <div class="input-group">
+            <label>Age</label>
+            <input
+              type="number"
+              id="ageInput"
+              placeholder="e.g. 20"
+              min="1"
+              max="99"
+            />
+          </div>
+        </div>
+        <button id="mainBtn" onclick="addGuest()">
+          <span class="btn-icon">🚪</span>
+          <span>Check the Gate</span>
+        </button>
+      </section>
+
+      <!-- Bio Result -->
+      <section id="output" class="bio-card hidden">
+        <div class="verdict-emoji" id="verdictEmoji"></div>
+        <div class="verdict-text" id="verdictText"></div>
+        <div class="bio-sentence" id="bioSentence"></div>
+        <div class="verdict-image" id="verdictImage"></div>
+      </section>
+
+      <!-- Guest List -->
+      <section class="list-section">
+        <div class="list-header">
+          <h2>Tonight's List</h2>
+          <div class="count-pill" id="countPill">0 checked</div>
+        </div>
+        <div id="guestListDisplay" class="guest-list">
+          <p class="empty-state">
+            Nobody's been checked yet. Add your first guest above ☝️
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
